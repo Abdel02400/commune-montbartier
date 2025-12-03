@@ -1,0 +1,25 @@
+.image-component {
+    display: flex;
+
+    &.image-component__skeleton {
+        background: var(--background-image-component-skeleton);
+        background-size: 200% 100%;
+        animation: 1.5s shine linear infinite;
+
+        img {
+            display: none;
+        }
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+}
+
+@keyframes shine {
+    to {
+      background-position-x: -200%;
+    }
+}

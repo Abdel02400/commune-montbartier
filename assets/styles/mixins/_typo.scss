@@ -1,0 +1,12 @@
+@use '../variables/typography' as *;
+
+@mixin panel-menu-title {
+    font-family: $font-bold;
+    font-size: $panel-menu-title-size;
+}
+
+@mixin typo($type) {
+    @if $type == 'panel-menu-title' {
+        @include panel-menu-title;
+    }
+}

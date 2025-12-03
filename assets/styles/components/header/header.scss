@@ -1,0 +1,31 @@
+@use '../../functions/spacing' as *;
+@use 'header-mobile-menu';
+
+.header {
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    position: -webkit-sticky;
+    z-index: 40;
+    top: 0;
+
+    &.header__is-open {
+        height: 100vh;
+        z-index: 20;
+    }
+
+    .header__navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: space(2);
+        padding-bottom: space(2);
+        box-shadow: var(--header-box-shadow);
+        z-index: 40;
+
+        .header__navbar-logo {
+            width: 48px;
+            height: 48px;
+        }
+    }
+}
