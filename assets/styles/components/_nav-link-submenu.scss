@@ -1,0 +1,28 @@
+@use '../functions/spacing' as *;
+@use '../mixins/typo' as *;
+
+.nav-link-submenu {
+    position: absolute;
+    top: space(8);
+    background-color: var(--background);
+    border-radius: var(--border-radius);
+    box-shadow: var(--nav-link-submenu-box-shadow);
+    padding: space(4);
+
+    .nav-link-submenu__items {
+        display: flex;
+        flex-direction: column;
+
+        .nav-link-submenu__item {
+            cursor: pointer;
+            border-radius: var(--border-radius);
+            padding: space(2);
+            @include typo('nav-link-submenu');
+
+            &:hover {
+                color: var(--tonic);
+                background-color: var(--background-green-light);
+            }
+        }
+    }
+}

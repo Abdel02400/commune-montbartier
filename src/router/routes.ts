@@ -7,25 +7,25 @@ export const routes = asRouteType({
         path: `${ROUTE_PREFIX}`
     },
     municipality: {
-        path: `${ROUTE_PREFIX}municipality/{municipalitySubMenu}`
+        path: `${ROUTE_PREFIX}municipality/{submenu}`
     },
     childhood_youth: {
-        path: `${ROUTE_PREFIX}childhood-youth/{childhoodYouthSubMenu}`
+        path: `${ROUTE_PREFIX}childhood-youth/{submenu}`
     },
     economic_life: {
-        path: `${ROUTE_PREFIX}economic-life/{economicLifeSubMenu}`
+        path: `${ROUTE_PREFIX}economic-life/{submenu}`
     },
     urban_planning: {
-        path: `${ROUTE_PREFIX}urban-planning/{urbanPlanningSubMenu}`
+        path: `${ROUTE_PREFIX}urban-planning/{submenu}`
     },
     sport_culture: {
-        path: `${ROUTE_PREFIX}sport-culture/{sportCultureSubMenu}`
+        path: `${ROUTE_PREFIX}sport-culture/{submenu}`
     },
     pratical_life: {
-        path: `${ROUTE_PREFIX}pratical_life/{praticalLifeSubMenu}`
+        path: `${ROUTE_PREFIX}pratical_life/{submenu}`
     },
     intercommunality: {
-        path: `${ROUTE_PREFIX}intercommunality/{intercommunalitySubMenu}`
+        path: `${ROUTE_PREFIX}intercommunality/{submenu}`
     },
     contact: {
         path: `${ROUTE_PREFIX}contact`

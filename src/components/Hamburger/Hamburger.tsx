@@ -1,13 +1,12 @@
 import { useRef, type ReactElement } from 'react';
 import { clsx } from '@utils/styles/styles';
 import { useTouchHoverEffect } from '@hooks/useTouchHoverEffect';
+import { useAppDispatch, useAppSelector } from '@store/hook';
+import { setCurrentOpenSubmenu, setIsOpenMobileMenu } from '@store/slices/globalDataSlice';
 
-type Props = {
-  isOpenMobileMenu: boolean;
-  setIsOpenMobileMenu: () => void;
-};
-
-function Hamburger({ isOpenMobileMenu, setIsOpenMobileMenu }: Props): ReactElement {
+function Hamburger(): ReactElement {
+    const isOpenMobileMenu = useAppSelector((state) => state.global_data.isOpenMobileMenu);
+    const dispatch = useAppDispatch();
     const hamburgerRef = useRef<HTMLDivElement|null>(null);
     useTouchHoverEffect(hamburgerRef);
 
@@ -15,7 +14,10 @@ function Hamburger({ isOpenMobileMenu, setIsOpenMobileMenu }: Props): ReactEleme
         <div 
             ref={hamburgerRef} 
             className={clsx('hamburger', isOpenMobileMenu && 'hamburger__is-open')}
-            onClick={setIsOpenMobileMenu}
+            onClick={() => {
+                dispatch(setCurrentOpenSubmenu(undefined));
+                dispatch(setIsOpenMobileMenu(!isOpenMobileMenu));
+            }}
         >
             <span className='hamburger__item'></span>
         </div>

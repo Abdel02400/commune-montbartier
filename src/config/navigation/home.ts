@@ -1,4 +1,6 @@
+import type { NavigationMenuType } from '@models/navigation/navigation';
+
 export const HOME_NAVIGATION: NavigationMenuType = {
-    REDIRECT: 'home',
-    NAME: 'Accueil'
+    LABEL: 'Accueil',
+    PATH: 'home'
 };

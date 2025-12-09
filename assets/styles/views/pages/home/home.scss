@@ -1,0 +1,10 @@
+@use '../../../functions/spacing' as *;
+@use 'our-news';
+
+.home {
+    padding-top: space(10);
+    padding-bottom: space(10);
+    display: flex;
+    flex-direction: column;
+    gap: space(10);
+}

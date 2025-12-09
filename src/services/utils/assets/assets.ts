@@ -3,7 +3,7 @@
  * Permet de contrôler si on est en local ou non
  */
 const isLocal = (): boolean => {
-  return import.meta.env.DEV;
+    return import.meta.env.DEV;
 };
 
 /**
@@ -13,6 +13,6 @@ const isLocal = (): boolean => {
  * Permet de charger les img correctement
  */
 export function assets(path: string): string {
-  if (isLocal()) return `/assets/images/${path}`;
-  return `/build/images/${path}`;
+    if (isLocal()) return `/assets/images/${path}`;
+    return `/build/images/${path}`;
 }

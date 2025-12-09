@@ -1,12 +1,45 @@
 @use '../variables/typography' as *;
+@use '../variables/spacing-shape' as *;
+
+@mixin title {
+    font-family: $font-bold;
+    font-size: $title-h2-size-mobile;
+
+    @media only screen and (min-width: $small-breakpoint) {
+        font-size: $title-h2-size;
+    }
+}
 
 @mixin panel-menu-title {
-    font-family: $font-bold;
+    font-family: $font-medium;
     font-size: $panel-menu-title-size;
 }
 
+@mixin panel-menu-submenu {
+    font-family: $font-medium;
+    font-size: $panel-menu-submenu-size;
+}
+
+@mixin nav-link {
+    font-family: $font-medium;
+    font-size: $nav-link-size;
+}
+
+@mixin nav-link-submenu {
+    font-family: $font-medium;
+    font-size: $nav-link-submenu-size;
+}
+
 @mixin typo($type) {
-    @if $type == 'panel-menu-title' {
+    @if $type == 'title' {
+        @include title;
+    } @else if $type == 'panel-menu-title' {
         @include panel-menu-title;
+    } @else if $type == 'panel-menu-submenu' {
+        @include panel-menu-submenu;
+    } @else if $type == 'nav-link' {
+        @include nav-link;
+    } @else if $type == 'nav-link-submenu' {
+        @include nav-link-submenu;
     }
 }

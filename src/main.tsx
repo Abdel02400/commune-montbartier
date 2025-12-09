@@ -2,12 +2,13 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Provider } from 'react-redux';
 import { BrowserRouter } from 'react-router-dom';
+import { store } from '@store/store';
 import App from './App.tsx';
 import '../assets/styles/app.scss';
 
 createRoot(document.getElementById('root')!).render(
     <StrictMode>
-        <Provider>
+        <Provider store={store}>
             <BrowserRouter
                 future={{
                     v7_startTransition: true,

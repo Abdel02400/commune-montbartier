@@ -1,0 +1,9 @@
+@use '../../functions/spacing' as *;
+
+.header__menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    gap: space(4);
+}

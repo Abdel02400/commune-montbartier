@@ -1,0 +1,34 @@
+@use '../functions/spacing' as *;
+@use '../variables/effect' as *;
+@use '../mixins/typo' as *;
+
+.panel-menu-submenu {
+    background-color: var(--background-grey);
+    display: none;
+
+    &.panel-menu-submenu__is-open {
+        display: block;
+    }
+
+    .panel-menu-submenu__items {
+        display: flex;
+        flex-direction: column;
+
+        .panel-menu-submenu__item {
+            cursor: pointer;
+            padding: space(2) space(4);
+            box-shadow: var(--panel-menu-submenu-box-shadow);
+            @include typo('panel-menu-submenu');
+
+            &.#{$touch-hover-effect} {
+                background-color: var(--background-green-light);
+            }
+
+            @media (hover: hover) and (pointer: fine) {
+                &:hover { 
+                    background-color: var(--background-green-light); 
+                }
+            }
+        }
+    }
+}

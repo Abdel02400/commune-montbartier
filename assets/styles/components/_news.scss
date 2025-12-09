@@ -1,0 +1,28 @@
+@use '../functions/spacing' as *;
+
+.news {
+    display: flex;
+    gap: space(6);
+
+    .news__item {
+        display: flex;
+        flex: 1;
+        border-radius: var(--border-radius);
+        background-color: var(--background);
+        box-shadow: var(--box-shadow);
+        overflow: hidden;
+
+        .news__item-image {
+            flex: 2;
+            align-items: center;
+        }
+
+        .news_item-content {
+            flex: 3;
+            display: flex;
+            flex-direction: column;
+            gap: space(2);
+            padding: space(4);
+        }
+    }
+}

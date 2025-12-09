@@ -1,7 +1,11 @@
+import type { NavigationMenuType } from '@models/navigation/navigation';
 import { CHILDHOOD_YOUTH_NAVIGATION } from './childhood-youth';
 import { ECONOMIC_LIFE_NAVIGATION } from './economic-life';
 import { HOME_NAVIGATION } from './home';
 import { MUNICIPALITY_NAVIGATION } from './municipality';
+import { CONTACT_NAVIGATION } from './contact';
+import { INTERCOMMUNALITY_NAVIGATION } from './intercommunality';
+import { PRATICAL_LIFE_NAVIGATION } from './pratical-life';
 
 // export const NAVIGATION_NAME: NavigationNameType = {
 //     HOME: 'Accueil',
@@ -15,11 +19,14 @@ import { MUNICIPALITY_NAVIGATION } from './municipality';
 //     CONTACT: 'Nous contacter'
 // };
 
-export const NAVIGATION_NAME = [
+export const NAVIGATION_NAME: NavigationMenuType[] = [
     HOME_NAVIGATION,
     MUNICIPALITY_NAVIGATION,
     CHILDHOOD_YOUTH_NAVIGATION,
-    ECONOMIC_LIFE_NAVIGATION
+    ECONOMIC_LIFE_NAVIGATION,
+    PRATICAL_LIFE_NAVIGATION,
+    INTERCOMMUNALITY_NAVIGATION,
+    CONTACT_NAVIGATION
 ];
 
 // export const NAVIGATION_NAME = [

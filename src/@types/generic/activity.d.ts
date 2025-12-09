@@ -1,0 +1,1 @@
+type ActivityModeType = 'visible' | 'hidden' | undefined;

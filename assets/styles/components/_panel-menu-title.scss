@@ -12,6 +12,23 @@
     box-shadow: var(--panel-menu-title-box-shadow);
     @include typo('panel-menu-title');
 
+    .icon {
+        transition: all .2s ease-in-out;
+    }
+
+    &.panel-menu-title__is-open {
+        background-color: var(--background-green-light);
+        color: var(--tonic);
+
+        .icon {
+            transform: rotate(-180deg);
+
+            svg {
+                fill: var(--tonic);
+            }
+        }
+    }
+
     &.#{$touch-hover-effect} {
         background-color: var(--background-green-light);
     }

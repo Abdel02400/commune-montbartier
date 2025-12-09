@@ -1,0 +1,15 @@
+@use '../../../functions/spacing' as *;
+
+.our-news {
+    padding-top: space(10);
+    padding-bottom: space(10);
+    background-color: var(--background-green-light);
+
+    .our-news__content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: space(6);
+    }
+}

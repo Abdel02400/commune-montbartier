@@ -1,14 +1,4 @@
 /* eslint-disable @typescript-eslint/no-unused-expressions */
-type ClassDictionary = {
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  [id: string]: any;
-}
-
-// eslint-disable-next-line @typescript-eslint/no-empty-object-type
-interface ClassArray extends Array<ClassValue> {}
-
-type ClassValue = string | number | ClassDictionary | ClassArray | undefined | null | boolean;
-
 function toVal(mix: ClassValue) {
     let k;
     let y;

@@ -1,0 +1,9 @@
+@use '../mixins/typo' as *;
+
+.title {
+    @include typo(title);
+
+    span {
+        color: var(--tonic);
+    }
+}

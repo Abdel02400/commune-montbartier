@@ -20,7 +20,7 @@
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "erasableSyntaxOnly": true,
+    "erasableSyntaxOnly": false,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true,
     "paths": {
@@ -30,7 +30,9 @@
       "@hooks/*": ["./src/services/hooks/*"],
       "@views/*": ["./src/views/*"],
       "@components/*": ["./src/components/*"],
-      "@store/*": ["./src/store/*"]
+      "@store/*": ["./src/store/*"],
+      "@models/*": ["./src/models/*"],
+      "@mocks/*": ["./src/mocks/*"]
     },
   },
   "include": ["src"]
